@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="5" style="width: 500px; height: 300px;">
+        <tr>
+            <th colspan="4">Purchased Equipments(June, 2006)</th>
+        </tr>
+        <tr>
+            <th rowspan="2">Item Num#</th>
+            <th rowspan="2">Item Picture</th>
+            <th>Item Description</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <th>Shipping Handling, Installation, etc</th>
+            <th>Expense</th>
+        </tr>
+        <tr>
+            <td rowspan="2">1.</td>
+            <td rowspan="2"><img style="width: 80px;" src="../image/ETEC-HTML5-Table-2.bmp" alt=""></td>
+            <td>IBM Clone Computer.</td>
+            <td>$400.00</td>
+        </tr>
+        <tr>
+            <td>Shipping Handling, Installation, etc</td>
+            <td>$20.00</td>
+        </tr>
+        <tr>
+            <td rowspan="2">2.</td>
+            <td rowspan="2"><img style="width: 80px;" src="../image/ETEC-HTML5-Table-3.bmp" alt=""></td>
+            <td>1GB RAM Module for Computer</td>
+            <td>$50.00</td>
+        </tr>
+        <tr>
+            <td>Shipping Handling, Installation, etc</td>
+            <td>$14.00</td>
+        </tr>
+        <tr>
+            <th colspan="4">Purchased Equipments(June, 2006)</th>
+        </tr>
+    </table>
+    <br>
+
+    <form action="">
+        <span>Username</span> <br>
+        <input type="text" placeholder="Enter username"> <br>
+        <br>
+
+        <span>Email</span> <br>
+        <input type="email" placeholder="Enter email"> <br>
+        <br>
+
+        <span>Phone number</span> <br>
+        <input type="number" placeholder="Enter phone number"> <br>
+        <br>
+
+        <span>Password</span><br>
+        <input type="password" placeholder="Enter password"> <br>
+        <br>
+
+        <span>Select Gender:</span>
+        <select name="" id="">
+            <option value="">Male</option>
+            <option value="">Female</option>
+            <option disabled value="">Other</option>
+            <option selected value="">None</option>
+            <!-- "selected" used for show first-->
+            <!-- "disabled" used for only show but we can't select it-->
+        </select>
+        <br>
+
+        <span>Select Country</span><br>
+        <span>Cambodia</span><input type="radio" name="country"> <br>
+        <span>United State</span><input type="radio" name="country"> <br>
+        <span>Canada</span><input type="radio" name="country"> <br>
+        <!-- "name" used for only select one -->
+
+        <span>Select Color:</span><input type="color"> <br>
+        <span>Select Date</span><input type="date"> <br>
+
+        <span>Remember me</span><input type="checkbox"> <br>
+
+        <span>Range</span><input type="range"> <br>
+
+        <button type="button">Normal buttom</button>
+        <input type="submit" value="Login">
+        <input type="reset" value="Clear">
+        <button type="button">Help</button>
+    </form>
+</body>
+</html>
